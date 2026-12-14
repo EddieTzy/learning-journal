@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习伴记"
+  short_description: "边学边记录知识点、问答与理解修正，合并关联侧聊并维护可复习进度"
+  default_prompt: "使用 $learning-journal 带我学习当前主题，自动沉淀主会话和关联侧聊的知识点、问答与进度。"
